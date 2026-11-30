@@ -10,7 +10,6 @@ void imprimirDiagnostico(std::ostream& salida, const std::string& archivo, int l
 
     salida << std::setw(5) << linea << " | " << *textoLinea << '\n';
     salida << "      | ";
-    // Copiamos las tabulaciones del codigo para que el ^ quede alineado.
     for (int i = 0; i < columna - 1; ++i) {
         char c = i < static_cast<int>(textoLinea->size()) ? (*textoLinea)[static_cast<std::size_t>(i)] : ' ';
         salida << (c == '\t' ? '\t' : ' ');
